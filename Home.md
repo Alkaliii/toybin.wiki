@@ -1,4 +1,3 @@
-# Docs
 
 Welcome to the toybin! wiki
 
