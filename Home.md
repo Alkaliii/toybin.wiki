@@ -1,5 +1,5 @@
 
-Welcome to the toybin! wiki
+Welcome to the **toybin!** wiki
 
 toybin! is a plugin for Godot 4.x that aims to simplify the process of using [Playroom](https://joinplayroom.com/). Playroom is a web-based multiplayer backend that's free to use¹. On this wiki you can find all the documentation relating to toybin! and some tips for utilizing Playroom.
 
@@ -12,7 +12,7 @@ This plugin is built around providing encapsulations for the Playroom API. It al
 > Playroom only supports the web platform. You can still export your game to other platforms, but Playroom features will be unavailable.
 
 ## Supported Playroom features
-[[Playroom Documentation]](https://docs.joinplayroom.com/components)
+Refer to [Playroom Documentation](https://docs.joinplayroom.com/components) for more details on these features
 - Lobby
 - Matchmaking
 - Joystick and Gamepads
