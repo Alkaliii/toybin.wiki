@@ -21,8 +21,20 @@
 You can close the export window now.
 
 ### Setting up toybin!
-While not necessary on the [Hobby plan](https://joinplayroom.com/pricing), you can obtain an API key from Playroom to use with your project. You can feed this key into toybin! So it can automatically feed it to Playroom on your behalf.
+While not necessary on the [Hobby plan](https://joinplayroom.com/pricing), you can obtain an API key from Playroom to use with your project. toybin! does not require your Game API Key and **you are responsible** for feeding the said key to Playroom should you need to. 
 
-If you would like toybin to do this for you please follow these steps
+Playroom also uses a Game ID system. You can feed your Game ID to toybin! to have it automatically feed it to Playroom.
+
+If you would like toybin to do this for you please follow these steps.
 1. Obtain an Game ID
     1. Go to https://dev.joinplayroom.com/
+    2. Create an account or log in
+    3. Click `+ New Project`
+    4. Copy the Game ID
+
+2. Give the Game ID to toybin!
+[OPTION 1] Paste in project settings
+Paste the Game ID in the field found at `Project -> Project Settings -> Toybin -> General -> Game ID`
+
+[OPTION 2] Provide a path to an `.env` file in project settings
+1. Create and `.env` file
