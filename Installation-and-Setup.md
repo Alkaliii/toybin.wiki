@@ -1,6 +1,6 @@
 ## Installation
 1. Install toybin!
-    1. Copy this repository and move the `addons/toybin` folder to the `addons` folder of your project.
+    1. Copy this repository and move the `toybin` folder from `addons` to the `addons` folder of your project.
 2. Enable toybin!
     1. `Project -> Project Settings -> Plugins`
     2. Check the box beside `toybin!`
@@ -58,4 +58,13 @@ game_id="<YourGameID>"
 ---
 
 ## Validating
-You can check if everything is working properly by running your project. Since Playroom is only available on the web select `Run on Browser` or press `Shift+F5` on Windows.
+You can check if everything is working properly by running your project. Since Playroom is only available on the web select `Run in Browser` or press `Shift+F5` to run a debug build in your default browser.
+
+if you get the following messages in your output, then toybin! should be setup perfectly.
+```swift
+[toybin!] Playroom <Ply.rm> is available.
+[toybin!] is running? : true
+```
+
+> [!NOTE]
+> toybin! still can still mostly function as long as Playroom is available. `_status()` just does additional checks for your Game ID.
