@@ -20,8 +20,9 @@
 
 You can close the export window now.
 
+---
 ### Setting up toybin!
-While not necessary on the [Hobby plan](https://joinplayroom.com/pricing), you can obtain an API key from Playroom to use with your project. toybin! does not require your Game API Key and **you are responsible** for feeding the said key to Playroom should you need to. 
+While not necessary on the [Hobby plan](https://joinplayroom.com/pricing), you can obtain an API key from Playroom to use with your project. toybin! does not require your Game API Key and **you are responsible** for feeding the API key to Playroom should you need to. 
 
 Playroom also uses a Game ID system. You can feed your Game ID to toybin! to have it automatically feed it to Playroom.
 
@@ -33,8 +34,28 @@ If you would like toybin to do this for you please follow these steps.
     4. Copy the Game ID
 
 2. Give the Game ID to toybin!
-[OPTION 1] Paste in project settings
+
+**[OPTION 1]** Paste in project settings
+
 Paste the Game ID in the field found at `Project -> Project Settings -> Toybin -> General -> Game ID`
 
-[OPTION 2] Provide a path to an `.env` file in project settings
-1. Create and `.env` file
+**[OPTION 2]** Provide a path to an `.env` file in project settings
+1. Create and `.env` file somewhere in your project
+2. Paste or add this to your `.env` file 
+```cpp
+[playroom/enviroment_variables]
+
+game_id="<YourGameID>"
+```
+
+3. Add `.env` to the non-resource export include filter
+    1. Go to your Web Preset. `Project -> Export -> Web`
+    2. Select `Resources` and type `*.env` in the first field
+4. Add the `res://...` path to your `.env` file to the field found at `Project -> Project Settings -> Toybin -> General -> Game ID Env Path`
+
+> [!TIP]
+> You can bypass this feature by checking the box found at `Project -> Project Settings -> Toybin -> General -> Ignore Missing Game ID`. You can feed a Game ID into Playroom on your own using `initOptions.override_game_id`.
+---
+
+## Validating
+You can check if everything is working properly by running your project. Since Playroom is only available on the web select `Run on Browser` or press `Shift+F5` on Windows.
